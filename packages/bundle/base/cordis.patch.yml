@@ -229,6 +229,9 @@
       config:
         sampleOverCapGlobResults: false
 
+    - id: tool-git-commit
+      name: '@deepseek-ai/dsh-tool-git-commit'
+
     - id: agent-instructions
       name: '@deepseek-ai/dsh-agent-instructions'
       config:
